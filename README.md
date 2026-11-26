@@ -1,5 +1,7 @@
 # Yew Duskmoon UI
 
+> **This project has moved to [Duskmoon Web](https://github.com/duskmoon-dev/duskmoon-web).**
+
 `yew-duskmoon` provides Duskmoon UI components for [Yew](https://yew.rs/) applications.
 
 [![CI](https://github.com/duskmoon-dev/yew-duskmoon-ui/actions/workflows/ci.yml/badge.svg)](https://github.com/duskmoon-dev/yew-duskmoon-ui/actions/workflows/ci.yml)
